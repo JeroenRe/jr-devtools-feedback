@@ -9,3 +9,6 @@ contact_links:
   - name: Support policy and FAQ
     url: https://jr-devtools.com/support/
     about: Common questions about installing and licensing the extensions.
+  - name: MCP Server for Azure DevOps Server
+    url: https://github.com/jr-devtools/ado-server-mcp/issues
+    about: Bugs and feature requests for the MCP server go to its own repository.
